@@ -1,0 +1,7 @@
+{
+ "workspace_id": "0cf50e7f883c406f9db656933d2b7d5b",
+ "press_sheet_result_id": "0d4e426a7e7f401ba3970848579f6962",
+ "reflection_receipt_result_id": "06077f0c634c4e0fa26d8f0f1cbc0856",
+ "data_root": "/workspace/gsb_231_2/studio-data",
+ "note": "Open MirrorDesk with MIRRORDESK_DATA pointing at this directory; the saved press-sheet artifact is the uncorrected canonical 1mm sheet; the adopted corrected proof lives in ../proof/."
+}

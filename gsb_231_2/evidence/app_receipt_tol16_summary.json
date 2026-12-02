@@ -1,0 +1,15 @@
+{
+ "predicted_reflection_pixels": 24168,
+ "paired_original_pixels": 23440,
+ "unobserved_reflection_pixels": 728,
+ "disagreeing_original_pixels": 20506,
+ "measured_fraction": 0.969878,
+ "disagreeing_fraction": 0.874829,
+ "median_channel_delta": 32.0,
+ "p90_channel_delta": 36.0,
+ "required_observed": 0.98,
+ "maximum_changed": 0.09,
+ "colour_tolerance": 16.0,
+ "outcome": "Independent reflection has missing measured pixels",
+ "eligible": false
+}
