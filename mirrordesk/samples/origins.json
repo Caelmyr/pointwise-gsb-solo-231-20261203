@@ -1,0 +1,35 @@
+{
+  "description": "Procedural optics teaching originals. A single synthetic artwork, synthetic paper print and two separately rendered camera views, with a separate detector support PNG. Units are measured model millimeters. No real equipment validation.",
+  "cylinder_radius_mm": 30.0,
+  "mirror_height_mm": 80.0,
+  "plane_mm": [
+    -122.0,
+    122.0,
+    -201.0,
+    5.0
+  ],
+  "print_pitch_mm": 0.5,
+  "designed_image_ray_fraction_reaching_table": 1.0,
+  "distinct_print_sites": 74003,
+  "camera_reference_placement_mm": [
+    0.0,
+    -145.0,
+    106.0
+  ],
+  "camera_return_placement_mm": [
+    9.0,
+    -143.0,
+    109.0
+  ],
+  "camera_reference": {
+    "mirror_pixels": 91488,
+    "paper_art_reflections": 24055,
+    "original_unseen": 0
+  },
+  "camera_return": {
+    "mirror_pixels": 90837,
+    "paper_art_reflections": 23813,
+    "original_unseen": 728
+  },
+  "observed_difference_in_return": "Physically moved camera; paper translated along the tabletop; illumination and detector support independently varied."
+}

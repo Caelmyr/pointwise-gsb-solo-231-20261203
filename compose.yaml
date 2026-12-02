@@ -1,0 +1,15 @@
+name: mirrordesk-234
+services:
+  studio:
+    build: .
+    image: mirrordesk:234
+    network_mode: bridge
+    init: true
+    ports:
+      - "127.0.0.1:${MIRRORDESK_HOST_PORT:-20634}:8080"
+    environment:
+      MIRRORDESK_DATA: /data
+    volumes:
+      - studio-records:/data
+volumes:
+  studio-records:
